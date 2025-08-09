@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Crypto-dashboard/static/css/main.e3cd2030.css",
+    "main.js": "/Crypto-dashboard/static/js/main.f24fdd10.js",
+    "index.html": "/Crypto-dashboard/index.html",
+    "main.e3cd2030.css.map": "/Crypto-dashboard/static/css/main.e3cd2030.css.map",
+    "main.f24fdd10.js.map": "/Crypto-dashboard/static/js/main.f24fdd10.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e3cd2030.css",
+    "static/js/main.f24fdd10.js"
+  ]
+}
